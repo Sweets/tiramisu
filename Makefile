@@ -21,5 +21,8 @@ install: $(TARGET)
 	mkdir -p $(DESTDIR)$(PREFIX)/bin
 	$(INSTALL) $(TARGET) $(DESTDIR)$(PREFIX)/bin/$(TARGET)
 
+uninstall: $(TARGET)
+	rm $(DESTDIR)$(PREFIX)/bin/$(TARGET)
+
 clean:
 	$(RM) ./tiramisu
